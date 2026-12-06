@@ -1,0 +1,1 @@
+{"description":"Skills, agents, and extensions by freegnu for Pi and other AI coding harnesses.","keywords":["pi-package"],"license":"MIT","name":"freegnu-skills","pi":{"extensions":["./extensions"],"skills":["./skills"]},"version":"0.1.0"}
