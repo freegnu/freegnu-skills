@@ -16,13 +16,26 @@ extensions/   Pi extensions (TypeScript/JavaScript)
 
 ### Pi
 
-As a package (installs every skill and extension in this repo):
+One command — installs every skill, agent, and extension in this repo as a
+Pi package:
 
 ```
 pi install git:github.com/freegnu/freegnu-skills
 ```
 
-Or a single skill, copied into your Pi skills directory:
+From the GitLab mirror instead:
+
+```
+pi install git:git@gitlab.com:freegnu/freegnu-skills
+```
+
+Update later with `pi update`, remove with `pi remove
+git:github.com/freegnu/freegnu-skills`.
+
+### Just one skill (any harness)
+
+Clone the repo and copy the single skill directory into your harness's
+skills directory — for Pi that's `~/.pi/agent/skills/`:
 
 ```
 git clone https://github.com/freegnu/freegnu-skills
